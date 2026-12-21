@@ -90,4 +90,4 @@ Com vivência nos setores de **tecnologia e mineração**, tenho uma base sólid
   <a href="https://github.com/spptz"><img src="https://img.shields.io/badge/github.com/spptz-161A2F?style=flat-square&logo=github&logoColor=E8EAF4" /></a>
 </p>
 
-<p align="center"><sub>Feito com <code>;</code> no Brasil 🇧🇷</sub></p>
+<p align="center"><sub>Feito com <code>💜</code> no Brasil 🇧🇷</sub></p>
