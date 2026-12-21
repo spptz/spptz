@@ -20,12 +20,14 @@
 
 <br>
 
-Estudante de **Engenharia de Software na PUC Minas** e desenvolvedor focado em criar soluções robustas com **C#, Java e .NET**, unindo rigor técnico à eficiência de processos.
+Estudante de **Engenharia de Software na PUC Minas** e desenvolvedor focado em aplicações web com **Java, Spring Boot e React**, além de automações de processos com **Python**.
 
 Com vivência nos setores de **tecnologia e mineração**, tenho uma base sólida em programação e metodologias ágeis. Busco usar o conhecimento técnico para impulsionar a inovação, resolver desafios complexos e impactar positivamente as organizações, sempre com foco no aprendizado contínuo.
 
 - 📍 Belo Horizonte, MG
-- 💼 Estagiário de TI na **Usiminas**
+- 💼 Estagiário de TI na **Usiminas**, automatizando rotinas de RH
+- 🚀 Projeto mais recente: [**Vintém Bank**](https://github.com/spptz/vintem-bank), um banco digital fictício full stack
+- 📚 Estudando agora: **React** e **TypeScript**
 - 🎯 Interesses: **FullStack**, **IA** e **Análise de Dados**
 - 🏎️ Fórmula 1 · ⚽ Futebol · 🎮 Games
 
@@ -47,7 +49,7 @@ Com vivência nos setores de **tecnologia e mineração**, tenho uma base sólid
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,js,react,html,css,mysql,aws,git,vscode,visualstudio&perline=13&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,spring,ts,react,js,py,cs,dotnet,html,css,mysql,aws,git,vscode&perline=14&theme=dark" />
 </p>
 
 <br>
@@ -55,9 +57,10 @@ Com vivência nos setores de **tecnologia e mineração**, tenho uma base sólid
 <img src="./assets/sec-projetos.svg" width="100%" alt="04 Meus projetos" />
 
 <p align="center">
-  <a href="https://github.com/spptz/personal-finance-tracker"><img src="./assets/projeto-financeiro.svg" width="32%" alt="Controle Financeiro" /></a>
-  <a href="https://github.com/spptz/Grand-Prix-Pitstop-Manager"><img src="./assets/projeto-pitstop.svg" width="32%" alt="Grand Prix PitStop Manager" /></a>
-  <a href="https://github.com/spptz/ReservasJa"><img src="./assets/projeto-reservasja.svg" width="32%" alt="ReservasJá" /></a>
+  <a href="https://github.com/spptz/vintem-bank"><img src="./assets/projeto-vintem.svg" width="24%" alt="Vintém Bank" /></a>
+  <a href="https://github.com/spptz/ReservasJa"><img src="./assets/projeto-reservasja.svg" width="24%" alt="ReservasJá" /></a>
+  <a href="https://github.com/spptz/personal-finance-tracker"><img src="./assets/projeto-financeiro.svg" width="24%" alt="Controle Financeiro" /></a>
+  <a href="https://github.com/spptz/Grand-Prix-Pitstop-Manager"><img src="./assets/projeto-pitstop.svg" width="24%" alt="Grand Prix PitStop Manager" /></a>
 </p>
 
 <br>
