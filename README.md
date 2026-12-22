@@ -8,7 +8,7 @@
   <a href="https://spptz.github.io/lucaserick.github.io/"><img src="https://img.shields.io/badge/Portfólio-0F1222?style=for-the-badge&logo=googlechrome&logoColor=4CE6F2" /></a>
   <a href="https://www.linkedin.com/in/lukkstw/"><img src="https://img.shields.io/badge/LinkedIn-0F1222?style=for-the-badge&logo=linkedin&logoColor=B98AFF" /></a>
   <a href="mailto:lucaserick179@outlook.com"><img src="https://img.shields.io/badge/E--mail-0F1222?style=for-the-badge&logo=maildotru&logoColor=4CE6F2" /></a>
-  <a href="https://www.instagram.com/lukk.stw/"><img src="https://img.shields.io/badge/Instagram-0F1222?style=for-the-badge&logo=instagram&logoColor=B98AFF" /></a>
+  <a href="https://www.instagram.com/lucaserickk._/"><img src="https://img.shields.io/badge/Instagram-0F1222?style=for-the-badge&logo=instagram&logoColor=B98AFF" /></a>
   <img src="https://komarev.com/ghpvc/?username=spptz&style=for-the-badge&color=9B49F5&label=VISITAS" />
 </p>
 
